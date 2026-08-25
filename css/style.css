@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Special offers style section */
+
+.special-offers{
+    width: 100%;
+    height: 800px;
+    background-image: url(/img/bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 110px 0px 0px 80px;
+}
+
+.container{
+    width: 40%;
+    padding-top: 30px;
+}
+
+.special-offers-btn{
+    width: 220px;
+    background-color: white;
+    color: orangered;
+    font-size: 25px;
+    font-family: cursive;
+    border-radius: 25px;
+    padding: 5px 20px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.discount-text{
+    font-size: 80px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.container .lorem{
+    color: lightgray;
+    margin-top: 5px;
+}
+
+.images-cont{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin: 20px 0px;
+}
+
+
+.images-cont img{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+}
